@@ -5,6 +5,7 @@ import ServicesGrid from "@/components/ServicesGrid";
 import ProcessTimeline from "@/components/ProcessTimeline";
 import RefurbishedTeaser from "@/components/RefurbishedTeaser";
 import Footer from "@/components/Footer";
+import LocationSection from "@/components/LocationSection";
 
 const Index = () => {
   return (
@@ -16,6 +17,7 @@ const Index = () => {
         <ServicesGrid />
         <ProcessTimeline />
         <RefurbishedTeaser />
+        <LocationSection />
       </main>
       <Footer />
     </div>
