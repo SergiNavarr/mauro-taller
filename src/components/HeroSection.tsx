@@ -2,7 +2,8 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-workbench.jpg";
 
-const WHATSAPP_URL = "https://wa.me/5493794000000?text=Hola,%20quiero%20pedir%20un%20presupuesto";
+const WHATSAPP_URL = "https://wa.me/5493794069875?text=Hola,%20quiero%20consultar%20por%20una%20reparación";
+
 
 const HeroSection = () => {
   return (
@@ -19,8 +20,7 @@ const HeroSection = () => {
               Reparación técnica profesional.
             </p>
             <p className="mt-5 text-base leading-relaxed text-muted-foreground md:text-lg">
-              Especialistas en iPhone y Android. Diagnóstico preciso, repuestos
-              de calidad y garantía escrita.
+              Reparaciones de Android y Iphone
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Button asChild size="lg" className="rounded-full px-7 shadow-elevated">

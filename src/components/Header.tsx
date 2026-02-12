@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Menu, X, Smartphone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-const WHATSAPP_URL = "https://wa.me/5493794000000?text=Hola,%20quiero%20consultar%20por%20una%20reparación";
+const WHATSAPP_URL = "https://wa.me/5493794069875?text=Hola,%20quiero%20consultar%20por%20una%20reparación";
 
 const Header = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -17,13 +17,18 @@ const Header = () => {
     <header className="sticky top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur-xl">
       <div className="container flex h-16 items-center justify-between">
         {/* Logo */}
-        <a href="#" className="flex items-center gap-2">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary">
-            <Smartphone className="h-5 w-5 text-primary-foreground" />
+        <a href="/" className="flex items-center gap-2.5 group">
+          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary shadow-sm transition-transform group-hover:scale-105">
+            <Smartphone className="h-6 w-6 text-primary-foreground" />
           </div>
-          <span className="text-lg font-bold tracking-tight text-foreground">
-            Técnico Pro
-          </span>
+          <div className="flex flex-col">
+            <span className="text-xl font-bold tracking-tight text-foreground leading-none">
+              Mauro
+            </span>
+            <span className="text-[10px] font-medium text-muted-foreground tracking-widest uppercase">
+              Servicio Técnico
+            </span>
+          </div>
         </a>
 
         {/* Desktop Nav */}
